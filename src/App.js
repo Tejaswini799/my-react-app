@@ -5,6 +5,23 @@ function App() {
   return (
     <div className="App">
       <header className="App-header">
+
+        {/* 🔹 Navbar Section */}
+        <nav
+          style={{
+            backgroundColor: '#333',
+            padding: '10px',
+            display: 'flex',
+            justifyContent: 'center',
+            gap: '20px'
+          }}
+        >
+          <a href="#" style={{ color: 'white', textDecoration: 'none' }}>Home</a>
+          <a href="#" style={{ color: 'white', textDecoration: 'none' }}>About</a>
+          <a href="#" style={{ color: 'white', textDecoration: 'none' }}>Contact</a>
+        </nav>
+
+        {/* 🔹 Default React Content */}
         <img src={logo} className="App-logo" alt="logo" />
         <p>
           Edit <code>src/App.js</code> and save to reload.
@@ -17,6 +34,7 @@ function App() {
         >
           Learn React
         </a>
+
       </header>
     </div>
   );
